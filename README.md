@@ -1,6 +1,6 @@
-# <a href="https://www.linkedin.com/in/annabamsey/">Anna Bamsey</a>'s Cybersecurity Project Portfolio 🔐
+# [Anna Bamsey](https://www.linkedin.com/in/annabamsey)'s Cybersecurity Project Portfolio 🔐
 
-Hands-on projects in Azure covering vulnerability management, GRC, and incident response. Each project includes the evidence behind the results.
+Hands-on projects in Azure covering vulnerability management, GRC, incident response and threat hunting. Each project includes the evidence behind the results.
 
 ## ⚠️ Vulnerability Management
 
@@ -10,8 +10,12 @@ Hands-on projects in Azure covering vulnerability management, GRC, and incident 
 
 - **[Honeypot Incident Response](https://github.com/AnnaBamsey/honeypot-incident-response)**: incident response and host forensics on an internet-exposed MySQL honeypot using Microsoft Sentinel, Defender for Endpoint and KQL
 
-<hr/>
+## 🔍 Threat Hunting
+
+- **[Threat Hunt: Password Spray to Persistence](https://github.com/AnnaBamsey/threat-hunt-password-spray-to-persistence)**: threat hunt in Microsoft Defender tracing a password spray to an implant, C2, three persistence mechanisms, a backdoor admin and lateral movement
+
+---
 
 ## 🤝 Connect With Me
 
-[LinkedIn](https://www.linkedin.com/in/annabamsey/)
+[LinkedIn](https://www.linkedin.com/in/annabamsey)
