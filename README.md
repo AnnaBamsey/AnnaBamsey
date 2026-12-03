@@ -5,6 +5,7 @@ Hands-on projects in Azure covering vulnerability management, GRC, incident resp
 ## ⚠️ Vulnerability Management
 
 - **[Vulnerability Management Program Implementation](https://github.com/AnnaBamsey/vulnerability-management-program)**: policy, stakeholder buy-in, CAB approval and 6 remediation rounds with Tenable (23 → 3 findings, 87% reduction)
+- **[Programmatic Vulnerability Remediations](https://github.com/AnnaBamsey/programmatic-vulnerability-remediations)**: PowerShell scripts for 6 Tenable findings, each verified with a rescan
 
 ## 🚨 Incident Response and Security Operations
 
